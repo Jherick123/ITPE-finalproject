@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Our Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>About Our Hotel</h1>
+    <nav>
+        <a href="about.html">About</a>
+        <a href="team.html">Management</a>
+    </nav>
+</header>
+
+<section class="container">
+    <h2>Who We Are</h2>
+    <p>
+        Our hotel is dedicated to providing guests with comfort, luxury, and
+        exceptional service. We focus on delivering a relaxing and enjoyable
+        experience for every visitor.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+        To offer high-quality hospitality services while ensuring customer
+        satisfaction and memorable stays.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+        To be recognized as a trusted and leading hotel known for excellence
+        and innovation in hospitality.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Hotel Management</p>
+</footer>
+
+</body>
+</html>
+

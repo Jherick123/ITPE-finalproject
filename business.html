@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reserve Business Facility</title>
+    <style>
+        .business {
+            font-family: Arial;
+            margin: 0;
+            background-color: #ecf0f1;
+        }
+
+        .businessheader {
+            background: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .form-container {
+            width: 80%;
+            max-width: 400px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 6px gray;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .btn12 {
+            width: 100%;
+            padding: 10px;
+            background: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        btn12:hover {
+            background: #1e8449;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #2980b9;
+        }
+    </style>
+</head>
+<body class="business">
+
+<header class="businessheader">
+    <h1>Reserve a Facility</h1>
+</header>
+
+<div class="form-container">
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Select Facility:</label>
+        <select>
+            <option>Conference Room</option>
+            <option>Meeting Room</option>
+            <option>Business Center</option>
+        </select>
+
+        <label>Date:</label>
+        <input type="date" required>
+
+        <label>Time:</label>
+        <input type="time" required>
+
+        <button class="btn12" type="submit">Reserve Now</button>
+    </form>
+
+    <a href="facilities.html">← Back to Facilities</a>
+
+</div>
+
+</body>
+</html>

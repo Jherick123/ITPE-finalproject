@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jacuzzi Booking</title>
+    <style>
+        .jacbook {
+            font-family: Arial;
+            margin: 0;
+            background-color: #d1f2eb;
+        }
+
+        .jacbookhead {
+            background: #117a65;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .form-container {
+            width: 80%;
+            max-width: 400px;
+            margin: 30px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 6px gray;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .btn10 {
+            width: 100%;
+            padding: 10px;
+            background: #1abc9c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        btn10:hover {
+            background: #148f77;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            text-decoration: none;
+            color: #117a65;
+        }
+    </style>
+</head>
+<body class="jacbook">
+
+<header class="jacbookhead">
+    <h1>Jacuzzi Booking</h1>
+</header>
+
+<div class="form-container">
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Select Jacuzzi Type:</label>
+        <select>
+            <option>Private Jacuzzi</option>
+            <option>Outdoor Jacuzzi</option>
+            <option>Couple Jacuzzi</option>
+        </select>
+
+        <label>Date:</label>
+        <input type="date" required>
+
+        <label>Time:</label>
+        <input type="time" required>
+
+        <button class="btn10" type="submit">Reserve Now</button>
+    </form>
+
+    <a href="jacservice.html">← Back to Services</a>
+
+</div>
+
+</body>
+</html>
